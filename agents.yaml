@@ -1,0 +1,12 @@
+name: 衣色谱智能穿搭助手
+description: 基于宋代美学的大学生服装颜色搭配AI助手
+
+model_provider: openai
+model: MiniMaxAI/MiniMax-M2.5
+base_url: https://api.siliconflow.cn/v1
+
+agents:
+  - name: ArtAnalyst
+    description: 艺术分析师
+  - name: ArtCritic
+    description: 艺术评论家
